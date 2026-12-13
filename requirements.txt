@@ -1,0 +1,11 @@
+torch>=1.12.0
+torchvision>=0.13.0
+torch-pruning>=1.3.0
+numpy
+PyYAML
+tqdm
+lmdb
+opencv-python
+scikit-image
+Pillow
+nvidia-ml-py

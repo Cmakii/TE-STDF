@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Compiled CUDA / C++ extensions
+*.so
+*.pyd
+*.o
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets & large generated outputs
+/data/
+/model/
+*.lmdb/
+*.yuv
+**/Imagens_Comparacao/
+**/Comparison_Frames/
